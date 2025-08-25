@@ -1,0 +1,134 @@
+[
+  {
+    "title": "Classic White Tee",
+    "slug": "classic-white-tee",
+    "description": "Soft cotton crew-neck t-shirt with a regular unisex fit.",
+    "price": 499,
+    "currency": "INR",
+    "image": "https://images.pexels.com/photos/12039633/pexels-photo-12039633.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "category": "t-shirts",
+    "stock": 60,
+    "rating": 4.4
+  },
+  {
+    "title": "Graphic Blue Tee",
+    "slug": "graphic-blue-tee",
+    "description": "Blue t-shirt with minimal front graphic print.",
+    "price": 549,
+    "currency": "INR",
+    "image": "https://images.pexels.com/photos/22613978/pexels-photo-22613978.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "category": "t-shirts",
+    "stock": 40,
+    "rating": 4.5
+  },
+  {
+    "title": "Black Fleece Hoodie",
+    "slug": "black-fleece-hoodie",
+    "description": "Cozy fleece hoodie with kangaroo pocket.",
+    "price": 1499,
+    "currency": "INR",
+    "image": "https://cdn.pixabay.com/photo/2022/03/31/21/07/man-7103683_1280.jpg",
+    "category": "hoodies",
+    "stock": 35,
+    "rating": 4.6
+  },
+  {
+    "title": "Minimalist Leather Watch",
+    "slug": "minimalist-leather-watch",
+    "description": "40mm analog watch with brown leather strap.",
+    "price": 2999,
+    "currency": "INR",
+    "image": "https://images.pexels.com/photos/4061280/pexels-photo-4061280.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "category": "watches",
+    "stock": 25,
+    "rating": 4.3
+  },
+  {
+    "title": "Steel Chronograph Watch",
+    "slug": "steel-chronograph-watch",
+    "description": "Stainless steel chronograph with date window.",
+    "price": 4499,
+    "currency": "INR",
+    "image": "https://cdn.pixabay.com/photo/2012/04/14/12/56/watch-33829_1280.png",
+    "category": "watches",
+    "stock": 18,
+    "rating": 4.5
+  },
+  {
+    "title": "Running Sneakers",
+    "slug": "running-sneakers",
+    "description": "Lightweight mesh runners with cushioned midsole.",
+    "price": 2199,
+    "currency": "INR",
+    "image": "https://cdn.pixabay.com/photo/2018/03/09/10/41/reebok-3211174_1280.png",
+    "category": "shoes",
+    "stock": 50,
+    "rating": 4.2
+  },
+  {
+    "title": "Leather Loafers",
+    "slug": "leather-loafers",
+    "description": "Formal slip-on loafers in genuine leather.",
+    "price": 2599,
+    "currency": "INR",
+    "image": "https://images.pexels.com/photos/20763458/pexels-photo-20763458.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "category": "shoes",
+    "stock": 28,
+    "rating": 4.1
+  },
+  {
+    "title": "Canvas Tote",
+    "slug": "canvas-tote",
+    "description": "Durable canvas tote for daily carry.",
+    "price": 399,
+    "currency": "INR",
+    "image": "https://cdn.pixabay.com/photo/2024/10/20/10/04/ai-generated-9134591_1280.jpg",
+    "category": "bags",
+    "stock": 100,
+    "rating": 4.2
+  },
+  {
+    "title": "Laptop Backpack",
+    "slug": "laptop-backpack",
+    "description": "Padded 15.6 laptop backpack with organizer.",
+    "price": 1499,
+    "currency": "INR",
+    "image": "https://www.yourprint.in/new-admin-ajax.php?action=resize_outer_image&cfcache=all&url=med-s3/yP-mplace/Bags/Back_Packs/YPB094DGX84G_1.jpg&resizeTo=600",
+    "category": "bags",
+    "stock": 45,
+    "rating": 4.3
+  },
+  {
+    "title": "Aviator Sunglasses",
+    "slug": "aviator-sunglasses",
+    "description": "UV-protected metal frame aviators.",
+    "price": 799,
+    "currency": "INR",
+    "image": "https://m.media-amazon.com/images/I/81QiBoFaIkL._UY350_.jpg",
+    "category": "accessories",
+    "stock": 70,
+    "rating": 4.0
+  },
+  {
+    "title": "White Baseball Cap",
+    "slug": "white-baseball-cap",
+    "description": "Clean white baseball cap mockup on a neutral background.",
+    "price": 349,
+    "currency": "INR",
+    "image": "https://www.maisonag.com/cdn/shop/products/CC909DD8-C90A-44ED-9A3E-CA7B3C5976C3_1200x1200.jpg?v=1614545916",
+    "category": "accessories",
+    "stock": 80,
+    "rating": 4.1
+  },
+  {
+    "title": "Brown Leather Belt",
+    "slug": "brown-leather-belt",
+    "description": "Full-grain leather belt with metal buckle.",
+    "price": 699,
+    "currency": "INR",
+    "image": "https://5.imimg.com/data5/FY/HW/ZZ/SELLER-1223755/brown-leather-belt.jpg",
+    "category": "accessories",
+    "stock": 55,
+    "rating": 4.2
+  }
+]

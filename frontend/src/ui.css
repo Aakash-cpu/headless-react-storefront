@@ -1,0 +1,27 @@
+.container{max-width:1120px;margin:0 auto;padding:1rem}
+.hero{padding:12px 0 20px}
+.hero h1{margin:0 0 6px 0;font-size:28px}
+.hero p{margin:0;color:var(--muted)}
+.nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10;box-shadow:0 4px 12px rgba(0,0,0,.03)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;max-width:1120px;margin:0 auto;padding:12px 16px}
+.brand{font-weight:800;letter-spacing:.2px}
+.controls{display:flex;gap:10px;margin:10px 0 16px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}
+.card{border:1px solid var(--border);border-radius:12px;box-shadow:var(--shadow-sm);background:var(--bg);overflow:hidden;transition:transform .2s ease, box-shadow .2s ease}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow-md)}
+.card-body{padding:12px 14px}
+.card-title{font-weight:800;margin:8px 0 4px 0}
+.card-price{margin:0 0 8px 0}
+.img-wrap{position:relative}
+.img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;display:block;border-bottom:1px solid var(--border)}
+.row{display:flex;gap:10px;align-items:center}
+.btn{padding:8px 12px;border-radius:10px;border:1px solid var(--border);background:var(--bg);color:var(--text);cursor:pointer;transition:transform .1s ease, background .2s ease, color .2s ease, border-color .2s ease}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--btn);color:var(--btn-text);border-color:var(--btn)}
+.btn-ghost{background:var(--bg)}
+.cart-pill{display:inline-grid;place-items:center;min-width:22px;height:22px;border-radius:999px;background:var(--btn);color:var(--btn-text);font-size:12px;padding:0 6px}
+.theme-toggle{border-radius:999px;padding:6px 10px}
+.skeleton{background:linear-gradient(90deg,#f4f4f4 25%,#ececec 37%,#f4f4f4 63%);animation:shine 1.2s infinite ease;border-radius:10px}
+:root[data-theme="dark"] .skeleton{background:linear-gradient(90deg,#1a1a1a 25%,#222 37%,#1a1a1a 63%)}
+@keyframes shine{0%{background-position:-40% 0}100%{background-position:140% 0}}
+.muted{color:var(--muted)}
